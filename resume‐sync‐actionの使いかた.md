@@ -69,10 +69,16 @@ jobs:
 
 ## GitHub Actionsの起動
 
-LAPRAS Careerページへの同期は、pathsで指定した職務経歴書のファイルの変更か、もしくは手動実行で実施できます。
+LAPRAS Careerページへの同期は、pathsで指定した職務経歴書のファイルの変更による自動起動、もしくは手動実行できます。
 
 手動実行する場合は、Actions -> Sync Resume to LAPRASを選択し、Run Workflowを押してください。
 
 <img width="800" alt="CleanShot 2025-08-08 at 18 08 47@2x" src="https://github.com/user-attachments/assets/0c111ebb-fe3b-4e4c-a966-ba8d57b9bdcb" />
 
+成功すれば同期完了です 🎉 
+[LAPRASのCareerページ](https://lapras.com/cv)にアクセスして結果をご確認ください。
+
+また、同期結果の詳細（before, after, diff）はGitHub ActionsのArtifactに保存されるので、もし変更を戻したい場合はそちらをご利用ください。
+
+<img width="800" alt="CleanShot 2025-08-08 at 18 11 26@2x" src="https://github.com/user-attachments/assets/129ac3ee-1923-466e-bf2e-041b4ca5757e" />
 
