@@ -35,7 +35,7 @@ touch .github/workflows/resume-sync.yml
 resume.mdの部分は、ご自身のリポジトリのresumeのパスに変更してください。
 また、withの環境変数の部分も先ほど設定したsecretの変数名に変更してください。
 
-```
+```yml
 name: Sync Resume to LAPRAS
 
 on:
